@@ -1,0 +1,52 @@
+---
+title: 'Python 3.13 的 Path.glob("**") 变了：为什么检查了 is_dir() 仍可能出错？'
+description: "从一个目录遍历例子出发，分析版本变化、保护条件与静态评估的边界。"
+date: 2026-12-26
+categories: [Python, API 兼容性, 静态分析]
+draft: false
+---
+
+## 一个看似安全的遍历
+
+升级 Python 时，代码不一定会因为调用签名改变而报错。有时调用仍然合法，变化的是返回值的范围。下面是用于说明问题的例子，并非某个真实仓库的原文摘录：
+
+```python
+from pathlib import Path
+
+root = Path("data")
+if root.is_dir():
+    for path in root.glob("**"):
+        children = list(path.iterdir())
+```
+
+这段代码检查的是 `root`，不是循环中的每个 `path`。如果匹配结果包含普通文件，对它调用 `iterdir()` 就可能引发 `NotADirectoryError`；因此代码是否受影响，取决于版本、匹配模式和后续用法。
+
+## Python 3.13 改变了什么
+
+Python 3.13 的 pathlib 文档指出：当 glob 模式以 `**` 结尾时，结果可以包含文件和目录；在此前版本中，这类模式只返回目录。给模式添加末尾斜杠（例如 `**/`）可以只匹配目录。这里讨论的是特定模式的返回范围，不是说所有 `glob()` 调用都有问题。3.13 还新增了 `recurse_symlinks` 参数，那是另一项变化。
+
+## 如何验证和修正
+
+可以用一个最小目录验证：在临时 `data` 目录中放一个子目录和一个普通文件，分别用 Python 3.12 与 3.13 运行同一段示例，先打印 `sorted(str(p) for p in root.glob("**"))`，再观察对每个结果调用 `iterdir()` 的效果。记录解释器版本、系统和目录内容；排序是为了方便比较，文档不保证返回顺序。这里给出的是复现方法，不把本次写作说成已经完成双版本实验。
+
+如果业务只需要目录，可以改用 `root.glob("**/")`；也可以在使用每个结果前检查它本身：
+
+```python
+for path in root.glob("**"):
+    if path.is_dir():
+        children = list(path.iterdir())
+```
+
+检查结果本身能避免把已知普通文件当目录处理，但它不是所有文件系统错误的保证：检查之后路径仍可能变化，权限也可能不足。具体项目还需要按业务语义处理异常，并在目标环境中测试；不要把一个保护条件等同于“升级完全安全”。
+
+## 从例子到可追溯的评估
+
+在更大的代码库里，只搜索 `glob` 并不够：同名方法可能属于不同对象，模式也可能由运行时决定；即使看见 `is_dir()`，还要判断它检查的是根目录还是匹配结果。VersionLens-KG 的 P0 原型将官方文档整理为证据和变更事件，用 AST 提取调用及上下文，再结合版本和规则生成可追溯的 JSON 评估。它不执行被扫描源码，也不调用大模型。
+
+评估结果也有边界：`risk` 表示证据和静态上下文支持的潜在风险；`not_impacted` 只排除了特定变更机制；信息不足时保留 `unknown`，而不是强行判定安全。当前原型聚焦 Python 3.12 到 3.13 的 `pathlib.Path.glob` 变化，并非通用迁移保证。这个例子提醒我们：版本证据、调用上下文和实际回归测试需要一起看。
+
+## 参考资料
+
+- [Python 3.13 文档：Glob-style patterns](https://docs.python.org/3.13/library/pathlib.html#pathlib-pattern-language)
+- [Python 3.13 文档：Path.glob](https://docs.python.org/3.13/library/pathlib.html#pathlib.Path.glob)
+- [VersionLens-KG 项目](https://github.com/ZhenguoXU/versionlens-kg)
