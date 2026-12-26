@@ -1,0 +1,28 @@
+# 本地草稿、离线预览、正式渲染产物
+/_drafts/
+/_preview/
+/_site/
+/.quarto/
+/_freeze/
+/.quarto-local.yml
+/_quarto-local.yml
+/.local-*
+# 编辑器、临时文件和本地配置
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+*.bak
+*.swp
+*~
+.ipynb_checkpoints/
+.env
+.env.*
+.venv/
+*.pem
+*.key
+
+**/*.quarto_ipynb

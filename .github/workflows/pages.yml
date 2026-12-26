@@ -1,0 +1,56 @@
+name: Verify and publish Quarto site
+
+"on":
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check public sources
+        run: |
+          if git ls-files -- '_drafts/**' '_preview/**' '_site/**' | grep -q .; then
+            echo 'Private drafts or build output are tracked. Check staged paths.'
+            exit 1
+          fi
+          python3 _tools/check_site.py --source-only
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: "1.11.10"
+      - name: Build and check HTML
+        run: |
+          quarto render --no-execute
+          python3 _tools/check_site.py
+      - name: Upload verified site
+        if: github.ref == 'refs/heads/main' && vars.PUBLISH_PAGES == 'true'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && vars.PUBLISH_PAGES == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.release.outputs.page_url }}
+    steps:
+      - name: Publish verified build
+        id: release
+        uses: actions/deploy-pages@v4

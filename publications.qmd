@@ -1,0 +1,25 @@
+---
+pagetitle: "论文"
+---
+
+
+```{=html}
+<div class="zx-shell zx-page zx-inner zx-publications">
+  <div class="zx-lead"><span class="zx-kicker" lang="en">Publications</span><h1>论文</h1></div>
+  <div class="zx-prose">
+```
+
+{{< include _content/papers.md >}}
+
+{{< include _content/publications.md >}}
+
+```{=html}
+</div>
+  <div class="zx-blank zx-empty-copy">
+    <svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 10H5v28h24v-3M12 5h26v27H12zM18 12h14m-14 6h14m-14 6h8"/></svg>
+    <p>暂未列出论文。</p>
+  </div>
+  <details class="zx-guide" hidden><summary>填写提示</summary><p>按年份逆序添加正式题名、作者顺序、出版信息和已核实的链接。编辑 <code>_content/publications.md</code></p></details>
+  <div class="zx-next"><a class="zx-textlink" href="research.html">查看研究方向 <svg class="zx-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>
+</div>
+```

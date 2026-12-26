@@ -1,0 +1,23 @@
+---
+pagetitle: "联系方式"
+---
+
+
+```{=html}
+<div class="zx-shell zx-page zx-inner zx-contact">
+  <div class="zx-lead"><span class="zx-kicker" lang="en">Contact</span><h1>联系方式</h1></div>
+  <div class="zx-prose">
+```
+
+{{< include _content/contact.md >}}
+
+```{=html}
+</div>
+  <div class="zx-blank zx-empty-copy">
+    <svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M4 9h36v26H4zM4 10l18 15 18-15M4 35l12-14m24 14L28 21"/></svg>
+    <p>暂未公开联系方式。</p>
+  </div>
+  <details class="zx-guide" hidden><summary>填写提示</summary><p>仅添加你愿意公开的邮箱、学术主页或开发者账号。编辑 <code>_content/contact.md</code></p></details>
+  <div class="zx-next"><a class="zx-textlink" href="research.html">查看研究方向 <svg class="zx-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>
+</div>
+```

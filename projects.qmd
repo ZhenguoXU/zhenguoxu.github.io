@@ -1,0 +1,25 @@
+---
+pagetitle: "项目"
+---
+
+
+```{=html}
+<div class="zx-shell zx-page zx-inner zx-projects">
+  <div class="zx-lead"><span class="zx-kicker" lang="en">Projects</span><h1>项目</h1></div>
+  <div class="zx-prose">
+```
+
+{{< include _content/selected.md >}}
+
+{{< include _content/projects.md >}}
+
+```{=html}
+</div>
+  <div class="zx-blank zx-empty-copy">
+    <svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 35V10h13l4 5h17v20zM6 20h32M19 24l-4 4 4 4m6-8 4 4-4 4"/></svg>
+    <p>暂未公开项目。</p>
+  </div>
+  <details class="zx-guide" hidden><summary>填写提示</summary><p>每个项目使用一个二级标题，注明问题、个人贡献、验证情况与代码入口。编辑 <code>_content/projects.md</code></p></details>
+  <div class="zx-next"><a class="zx-textlink" href="blog.html">阅读技术博客 <svg class="zx-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>
+</div>
+```

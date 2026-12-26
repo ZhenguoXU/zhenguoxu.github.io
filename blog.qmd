@@ -1,0 +1,49 @@
+---
+pagetitle: "技术博客"
+listing:
+  id: notes
+  contents: [posts, _includes/empty.yml]
+  sort: "date desc"
+  date-format: iso
+  template: _includes/entries.ejs.md
+  sort-ui: false
+  filter-ui: false
+---
+
+
+```{=html}
+<div class="zx-shell zx-page zx-inner zx-blog">
+  <div class="zx-lead"><span class="zx-kicker" lang="en">Blog</span><h1>技术博客</h1></div>
+  <div id="zx-controls" hidden>
+    <div class="zx-filters">
+      <div class="zx-cats" role="group" aria-label="按分类筛选">
+        <button type="button" data-tag="" aria-pressed="true">全部</button>
+        <button type="button" data-tag="图机器学习" aria-pressed="false">图机器学习</button>
+        <button type="button" data-tag="知识工程" aria-pressed="false">知识工程</button>
+        <button type="button" data-tag="金融量化" aria-pressed="false">金融量化</button>
+        <button type="button" data-tag="AI 工程" aria-pressed="false">AI 工程</button>
+      </div>
+      <label class="zx-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.75"/><path d="m15 15 6 6"/></svg>
+        <input id="zx-query" type="search" aria-label="搜索标题、摘要或分类" placeholder="搜索标题、摘要或分类" autocomplete="off">
+      </label>
+    </div>
+    <div class="zx-result-row">
+      <span id="zx-count" role="status" aria-live="polite"></span>
+      <button type="button" id="zx-reset" hidden>清除筛选</button>
+    </div>
+  </div>
+```
+
+::: {#notes}
+:::
+
+
+```{=html}
+<div class="zx-blank zx-no-posts" id="zx-no-results">
+    <svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M10 5h17l7 7v26H10zM26 5v8h8M16 19h12m-12 6h12m-12 6h7"/></svg>
+    <p>还没有公开文章。</p>
+  </div>
+  <details class="zx-guide" hidden><summary>填写提示</summary><p>用文章模板在 _drafts 中新建草稿。正式文章放入 posts 后按发布日期排列，操作见 README.md。模板位于 <code>_templates/post.qmd</code></p></details>
+</div>
+```

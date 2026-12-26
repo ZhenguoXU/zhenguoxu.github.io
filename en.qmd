@@ -1,0 +1,167 @@
+---
+pagetitle: "Home"
+lang: en
+variables:
+  lang: en
+language:
+  skip-to-content: Skip to content
+listing:
+  id: notes
+  contents: [posts, _includes/empty.yml]
+  sort: "date desc"
+  date-format: iso
+  template: _includes/entries.ejs.md
+  sort-ui: false
+  filter-ui: false
+  max-items: 3
+---
+
+
+```{=html}
+<div class="zx-page zx-home" lang="en">
+<nav class="zx-rail" aria-label="On this page">
+  <a href="#top" aria-label="Top" title="Top"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 20 22 5l17 15M10 17v20h9V25h6v12h9V17"/></svg></a>
+  <a href="#research" aria-label="Research" title="Research"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="m7 29 8-21 21 7-8 23-21-9 29-14M15 8l13 30"/><circle cx="7" cy="29" r="3"/><circle cx="15" cy="8" r="3"/><circle cx="36" cy="15" r="3"/><circle cx="28" cy="38" r="3"/><circle class="zx-point" cx="21" cy="22" r="3.4"/></svg></a>
+  <a href="#projects" aria-label="Projects" title="Projects"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 35V10h13l4 5h17v20zM6 20h32M19 24l-4 4 4 4m6-8 4 4-4 4"/></svg></a>
+  <a href="#blog" aria-label="Blog" title="Blog"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M10 5h17l7 7v26H10zM26 5v8h8M16 19h12m-12 6h12m-12 6h7"/></svg></a>
+  <a href="#publications" aria-label="Publications" title="Publications"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 10H5v28h24v-3M12 5h26v27H12zM18 12h14m-14 6h14m-14 6h8"/></svg></a>
+</nav>
+<section class="zx-mast" id="top" aria-labelledby="zx-name">
+  <div class="zx-shell zx-hero">
+    <div class="zx-identity">
+      <h1 id="zx-name" lang="en">Zhenguo <span>Xu</span></h1>
+      <p class="zx-focus">Graph Machine Learning · Knowledge Engineering<br>Quantitative Research</p>
+      <div class="zx-prose zx-bio">
+```
+
+{{< include _content/about-en.md >}}
+
+```{=html}
+</div>
+      <p class="zx-default-bio" lang="en">Research portfolio and technical notes</p>
+      <div class="zx-actions">
+        <a class="zx-btn" href="projects.html"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 35V10h13l4 5h17v20zM6 20h32M19 24l-4 4 4 4m6-8 4 4-4 4"/></svg>Projects</a>
+        <a class="zx-btn" href="blog.html"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M10 5h17l7 7v26H10zM26 5v8h8M16 19h12m-12 6h12m-12 6h7"/></svg>Blog</a>
+        <a class="zx-btn" href="cv.html"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 5h28v34H8zM14 26h16M14 32h10M21 12h9m-9 6h9"/><circle cx="15" cy="15" r="2.8"/></svg>CV</a>
+        <a class="zx-btn" href="contact.html"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M4 9h36v26H4zM4 10l18 15 18-15M4 35l12-14m24 14L28 21"/></svg>Contact</a>
+      </div>
+    </div>
+    <div class="zx-profile"><img src="assets/profile.svg" width="180" height="180" alt=""></div>
+  </div>
+</section>
+```
+
+
+
+```{=html}
+<section class="zx-area" id="research" aria-labelledby="hd-research"><div class="zx-shell">
+  <div class="zx-line">
+    <h2 id="hd-research"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="m7 29 8-21 21 7-8 23-21-9 29-14M15 8l13 30"/><circle cx="7" cy="29" r="3"/><circle cx="15" cy="8" r="3"/><circle cx="36" cy="15" r="3"/><circle cx="28" cy="38" r="3"/><circle class="zx-point" cx="21" cy="22" r="3.4"/></svg><span>Research</span></h2>
+    <a class="zx-textlink" href="research.html">Overview <svg class="zx-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a>
+  </div>
+```
+
+
+
+```{=html}
+<div class="zx-topics">
+<a class="zx-topic" href="research.html#graph"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="m7 29 8-21 21 7-8 23-21-9 29-14M15 8l13 30"/><circle cx="7" cy="29" r="3"/><circle cx="15" cy="8" r="3"/><circle cx="36" cy="15" r="3"/><circle cx="28" cy="38" r="3"/><circle class="zx-point" cx="21" cy="22" r="3.4"/></svg>
+<span class="zx-topic-label"><strong>Graph Machine Learning</strong></span></a>
+<a class="zx-topic" href="research.html#knowledge"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="m5 14 17-9 17 9-17 9ZM5 22l17 9 17-9M5 30l17 9 17-9"/><path d="M22 22V12"/><circle class="zx-point" cx="22" cy="12" r="2.7"/></svg>
+<span class="zx-topic-label"><strong>Knowledge Engineering</strong></span></a>
+<a class="zx-topic" href="research.html#quant"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 6v32h34M6 29l9-10 8 6 14-17M30 8h7v7"/><path stroke-dasharray="2 4" d="M15 24v12m8-6v6m9-16v16"/><circle class="zx-point" cx="15" cy="19" r="2.7"/></svg>
+<span class="zx-topic-label"><strong>Quantitative Research</strong></span></a>
+</div>
+```
+
+
+
+```{=html}
+</div></section>
+```
+
+
+
+```{=html}
+<section class="zx-area" id="projects" aria-labelledby="hd-projects"><div class="zx-shell">
+  <div class="zx-line">
+    <h2 id="hd-projects"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 35V10h13l4 5h17v20zM6 20h32M19 24l-4 4 4 4m6-8 4 4-4 4"/></svg><span>Selected projects</span></h2>
+    <a class="zx-textlink" href="projects.html">All projects <svg class="zx-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a>
+  </div>
+```
+
+
+
+```{=html}
+<div class="zx-prose zx-selection">
+```
+
+{{< include _content/selected-en.md >}}
+
+```{=html}
+</div><p class="zx-empty-copy">No projects have been listed yet.</p>
+```
+
+
+
+```{=html}
+</div></section>
+```
+
+
+
+```{=html}
+<section class="zx-area" id="blog" aria-labelledby="hd-blog"><div class="zx-shell">
+  <div class="zx-line">
+    <h2 id="hd-blog"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M10 5h17l7 7v26H10zM26 5v8h8M16 19h12m-12 6h12m-12 6h7"/></svg><span>Recent writing</span></h2>
+    <a class="zx-textlink" href="blog.html">All posts <svg class="zx-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a>
+  </div>
+```
+
+::: {#notes}
+:::
+
+
+```{=html}
+<p class="zx-no-posts">No posts have been published yet.</p>
+```
+
+
+
+```{=html}
+</div></section>
+```
+
+
+
+```{=html}
+<section class="zx-area" id="publications" aria-labelledby="hd-publications"><div class="zx-shell">
+  <div class="zx-line">
+    <h2 id="hd-publications"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 10H5v28h24v-3M12 5h26v27H12zM18 12h14m-14 6h14m-14 6h8"/></svg><span>Publications</span></h2>
+    <a class="zx-textlink" href="publications.html">Full list <svg class="zx-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a>
+  </div>
+```
+
+
+
+```{=html}
+<div class="zx-prose zx-selection">
+```
+
+{{< include _content/papers.md >}}
+
+```{=html}
+</div><p class="zx-empty-copy">No publications have been listed yet.</p>
+```
+
+
+
+```{=html}
+</div></section>
+```
+
+
+
+```{=html}
+<div class="zx-shell zx-local-help"><details class="zx-guide" hidden><summary>Editing notes</summary><p>Edit <code>_content/about-en.md</code> for your bio and <code>_content/selected-en.md</code> for your projects.</p></details></div></div>
+```

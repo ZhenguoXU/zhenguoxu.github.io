@@ -1,0 +1,61 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - en.qmd
+    - research.qmd
+    - projects.qmd
+    - publications.qmd
+    - blog.qmd
+    - cv.qmd
+    - contact.qmd
+    - "posts/*/index.qmd"
+  resources:
+    - "assets/**"
+  preview:
+    host: 127.0.0.1
+
+website:
+  title: "Zhenguo Xu"
+  site-url: "https://zhenguoxu.github.io"
+  favicon: assets/mark.svg
+  search: false
+  draft-mode: gone
+
+# Pass the HTML language to the template. Quarto supplies the visible labels.
+variables:
+  lang: zh-CN
+language:
+  skip-to-content: "跳到正文"
+  section-title-abstract: "摘要"
+  section-title-references: "参考文献"
+  title-block-author-single: "作者"
+  title-block-author-plural: "作者"
+  title-block-published: "发布日期"
+  title-block-modified: "更新日期"
+  copy-button-tooltip: "复制代码"
+  copy-button-tooltip-success: "已复制"
+  callout-tip-title: "提示"
+  callout-note-title: "说明"
+  callout-warning-title: "警告"
+crossref:
+  fig-title: 图
+  tbl-title: 表
+format:
+  html:
+    theme: default
+    page-layout: custom
+    title-block-style: none
+    toc: false
+    anchor-sections: false
+    html-math-method: mathml
+    code-copy: true
+    code-overflow: scroll
+    css: assets/site.css
+    include-before-body: _includes/header.html
+    include-after-body: _includes/footer.html
+
+# 写作默认只展示代码。本站构建不需要执行研究代码或访问数据集。
+execute:
+  enabled: false

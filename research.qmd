@@ -1,0 +1,72 @@
+---
+pagetitle: "研究方向"
+---
+
+
+```{=html}
+<div class="zx-shell zx-page zx-inner zx-research">
+  <div class="zx-lead"><span class="zx-kicker" lang="en">Research</span><h1>研究方向</h1></div>
+```
+
+
+
+```{=html}
+<section class="zx-field" id="graph">
+  <div class="zx-field-title"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="m7 29 8-21 21 7-8 23-21-9 29-14M15 8l13 30"/><circle cx="7" cy="29" r="3"/><circle cx="15" cy="8" r="3"/><circle cx="36" cy="15" r="3"/><circle cx="28" cy="38" r="3"/><circle class="zx-point" cx="21" cy="22" r="3.4"/></svg><div><h2>图机器学习</h2><span lang="en">Graph Machine Learning</span></div></div>
+  <div class="zx-field-body">
+    <div class="zx-prose">
+```
+
+{{< include _content/graph.md >}}
+
+```{=html}
+</div>
+    <p class="zx-empty-copy">暂未添加研究介绍。</p>
+    <details class="zx-guide" hidden><summary>填写提示</summary><p>请填写研究问题、采用的方法及已公开的相关成果。编辑 <code>_content/graph.md</code></p></details>
+  </div>
+</section>
+```
+
+
+
+```{=html}
+<section class="zx-field" id="knowledge">
+  <div class="zx-field-title"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="m5 14 17-9 17 9-17 9ZM5 22l17 9 17-9M5 30l17 9 17-9"/><path d="M22 22V12"/><circle class="zx-point" cx="22" cy="12" r="2.7"/></svg><div><h2>知识工程</h2><span lang="en">Knowledge Engineering</span></div></div>
+  <div class="zx-field-body">
+    <div class="zx-prose">
+```
+
+{{< include _content/knowledge.md >}}
+
+```{=html}
+</div>
+    <p class="zx-empty-copy">暂未添加研究介绍。</p>
+    <details class="zx-guide" hidden><summary>填写提示</summary><p>请填写研究问题、采用的方法及已公开的相关成果。编辑 <code>_content/knowledge.md</code></p></details>
+  </div>
+</section>
+```
+
+
+
+```{=html}
+<section class="zx-field" id="quant">
+  <div class="zx-field-title"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 6v32h34M6 29l9-10 8 6 14-17M30 8h7v7"/><path stroke-dasharray="2 4" d="M15 24v12m8-6v6m9-16v16"/><circle class="zx-point" cx="15" cy="19" r="2.7"/></svg><div><h2>金融量化研究</h2><span lang="en">Quantitative Research</span></div></div>
+  <div class="zx-field-body">
+    <div class="zx-prose">
+```
+
+{{< include _content/quant.md >}}
+
+```{=html}
+</div>
+    <p class="zx-empty-copy">暂未添加研究介绍。</p>
+    <details class="zx-guide" hidden><summary>填写提示</summary><p>请填写研究问题、采用的方法及已公开的相关成果。编辑 <code>_content/quant.md</code></p></details>
+  </div>
+</section>
+```
+
+
+
+```{=html}
+<div class="zx-next"><a class="zx-textlink" href="projects.html">浏览项目 <svg class="zx-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div></div>
+```

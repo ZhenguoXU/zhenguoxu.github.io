@@ -1,0 +1,10 @@
+# 每篇文章独立使用 Quarto 的文章排版。
+page-layout: article
+title-block-style: default
+title-block-categories: true
+toc: true
+toc-title: 目录
+toc-depth: 3
+date-format: "YYYY-MM-DD"
+execute:
+  enabled: false

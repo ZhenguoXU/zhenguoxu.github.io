@@ -1,0 +1,23 @@
+---
+pagetitle: "个人简历"
+---
+
+
+```{=html}
+<div class="zx-shell zx-page zx-inner zx-cv">
+  <div class="zx-lead"><span class="zx-kicker" lang="en">Curriculum vitae</span><h1>个人简历</h1></div>
+  <div class="zx-prose">
+```
+
+{{< include _content/cv.md >}}
+
+```{=html}
+</div>
+  <div class="zx-blank zx-empty-copy">
+    <svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 5h28v34H8zM14 26h16M14 32h10M21 12h9m-9 6h9"/><circle cx="15" cy="15" r="2.8"/></svg>
+    <p>暂未公开简历。</p>
+  </div>
+  <details class="zx-guide" hidden><summary>填写提示</summary><p>请仅填写公开版经历。如需提供 PDF，先保存脱敏文件，再添加下载链接。编辑 <code>_content/cv.md</code></p></details>
+  <div class="zx-next"><a class="zx-textlink" href="projects.html">浏览项目 <svg class="zx-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>
+</div>
+```
