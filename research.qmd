@@ -1,72 +1,129 @@
 ---
 pagetitle: "研究方向"
+description: "Zhenguo Xu 的图机器学习、知识工程与金融量化研究。"
+format:
+  html:
+    css: [assets/site.css, assets/research/research.css]
+    include-in-header:
+      text: |
+        <script defer src="assets/research/figures.js"></script>
 ---
 
-
 ```{=html}
-<div class="zx-shell zx-page zx-inner zx-research">
-  <div class="zx-lead"><span class="zx-kicker" lang="en">Research</span><h1>研究方向</h1></div>
+<div class="zx-shell zx-page zx-inner zx-research" id="research-top" lang="zh-CN">
+<nav class="zx-rail" aria-label="研究方向导航">
+  <a href="#research-top" title="研究总述" aria-label="研究总述"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 10h28M10 35l12-12 12 12M22 23V39M22 23V17"/></svg></a>
+  <a href="#graph" title="图机器学习" aria-label="图机器学习"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="m7 29 8-21 21 7-8 23-21-9 29-14M15 8l13 30"/><circle cx="7" cy="29" r="3"/><circle cx="15" cy="8" r="3"/><circle cx="36" cy="15" r="3"/><circle cx="28" cy="38" r="3"/><circle class="zx-point" cx="21" cy="22" r="3.4"/></svg></a>
+  <a href="#knowledge" title="知识工程" aria-label="知识工程"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="m5 14 17-9 17 9-17 9ZM5 22l17 9 17-9M5 30l17 9 17-9"/><path d="M22 22V12"/><circle class="zx-point" cx="22" cy="12" r="2.7"/></svg></a>
+  <a href="#quant" title="金融量化研究" aria-label="金融量化研究"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 6v32h34M6 29l9-10 8 6 14-17M30 8h7v7"/><path stroke-dasharray="2 4" d="M15 24v12m8-6v6m9-16v16"/><circle class="zx-point" cx="15" cy="19" r="2.7"/></svg></a>
+</nav>
+<div class="zx-lead zr-lead">
+  <div><span class="zx-kicker" lang="en">Research</span><h1>研究方向</h1></div>
+  <div class="zr-intro">
+    <p>哪些关系能帮助模型做出更可靠的判断？</p>
+    <p>我的研究始于复杂网络与图机器学习。我关注模型如何选择邻居、利用传播方向，并在关系发生变化时调整判断。现在，我也在软件升级评估与金融量化研究中探索这些问题。</p>
+  </div>
+</div>
+<nav class="zr-jump" aria-label="跳转至研究方向">
+  <a href="#graph">图机器学习</a>
+  <a href="#knowledge">知识工程</a>
+  <a href="#quant">金融量化研究</a>
+</nav>
 ```
 
-
-
 ```{=html}
-<section class="zx-field" id="graph">
-  <div class="zx-field-title"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="m7 29 8-21 21 7-8 23-21-9 29-14M15 8l13 30"/><circle cx="7" cy="29" r="3"/><circle cx="15" cy="8" r="3"/><circle cx="36" cy="15" r="3"/><circle cx="28" cy="38" r="3"/><circle class="zx-point" cx="21" cy="22" r="3.4"/></svg><div><h2>图机器学习</h2><span lang="en">Graph Machine Learning</span></div></div>
-  <div class="zx-field-body">
-    <div class="zx-prose">
+<section class="zr-field" id="graph" aria-labelledby="zr-graph-title">
+  <div class="zr-head">
+    <span class="zr-num" aria-hidden="true">01</span>
+    <div class="zr-titles"><h2 id="zr-graph-title">图机器学习</h2><span lang="en">Graph Machine Learning</span></div>
+    <span class="zr-phase">博士研究</span>
+  </div>
+  <div class="zr-pair">
+    <div class="zr-copy">
 ```
 
 {{< include _content/graph.md >}}
 
 ```{=html}
-</div>
-    <p class="zx-empty-copy">暂未添加研究介绍。</p>
-    <details class="zx-guide" hidden><summary>填写提示</summary><p>请填写研究问题、采用的方法及已公开的相关成果。编辑 <code>_content/graph.md</code></p></details>
+    </div>
+    <figure class="zr-plate">
+      <a class="zr-diagram" href="assets/research/graph.svg" aria-label="放大图 1，四种网络表示与时间尺度" data-caption="四种网络表示与时间尺度">
+        <img src="assets/research/graph.svg" width="540" height="414" alt="静态网络显示节点之间的连接，多层网络区分关系类型，时空网络刻画跨时刻的传播，连续时间动态图描述不规则交互之间的状态变化。">
+      </a>
+      <figcaption><span><b>图 1</b>四种网络表示与时间尺度</span><a href="assets/research/graph.svg" class="zr-enlarge" aria-label="放大图 1"><svg class="zx-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m11-5v5h-5"/></svg>放大</a></figcaption>
+    </figure>
   </div>
+  <details class="zr-work">
+  <summary><span>代表论文与代码</span><span class="zr-info">2 篇论文 · 6 个代码仓库</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+  <div class="zr-sources">
+    <div><h3>代表论文</h3><p><a href="https://doi.org/10.3390/bdcc9040101">高铁网络与图卷积<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></a><small lang="en">Big Data and Cognitive Computing · 2025</small></p><p><a href="https://doi.org/10.1007/s10618-026-01248-1">多层图表示与自适应滤波<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></a><small lang="en">Data Mining and Knowledge Discovery · 2026</small></p></div>
+    <div><h3>研究代码</h3><ul><li><a href="https://github.com/ZhenguoXU/hsr-network-analysis"><span>高铁网络分析</span><span lang="en">HSR Network Analysis<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></span></a></li><li><a href="https://github.com/ZhenguoXU/igat-lp"><span>可解释链路预测</span><span lang="en">IGAT-LP<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></span></a></li><li><a href="https://github.com/ZhenguoXU/amn-arma"><span>多层图滤波</span><span lang="en">AMN-ARMA<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></span></a></li><li><a href="https://github.com/ZhenguoXU/st-dacp-net"><span>方向扩散与交通预测</span><span lang="en">ST-DACP-Net<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></span></a></li><li><a href="https://github.com/ZhenguoXU/cnt-dgnn"><span>历史交互缺失与鲁棒性</span><span lang="en">CNT-DGNN<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></span></a></li><li><a href="https://github.com/ZhenguoXU/pa-gnde"><span>连续时间动态图</span><span lang="en">PA-GNDE<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></span></a></li></ul></div>
+  </div>
+</details>
 </section>
 ```
 
-
-
 ```{=html}
-<section class="zx-field" id="knowledge">
-  <div class="zx-field-title"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="m5 14 17-9 17 9-17 9ZM5 22l17 9 17-9M5 30l17 9 17-9"/><path d="M22 22V12"/><circle class="zx-point" cx="22" cy="12" r="2.7"/></svg><div><h2>知识工程</h2><span lang="en">Knowledge Engineering</span></div></div>
-  <div class="zx-field-body">
-    <div class="zx-prose">
+<section class="zr-field" id="knowledge" aria-labelledby="zr-knowledge-title">
+  <div class="zr-head">
+    <span class="zr-num" aria-hidden="true">02</span>
+    <div class="zr-titles"><h2 id="zr-knowledge-title">知识工程</h2><span lang="en">Knowledge Engineering</span></div>
+    <span class="zr-phase">P0 研究原型</span>
+  </div>
+  <div class="zr-pair">
+    <div class="zr-copy">
 ```
 
 {{< include _content/knowledge.md >}}
 
 ```{=html}
-</div>
-    <p class="zx-empty-copy">暂未添加研究介绍。</p>
-    <details class="zx-guide" hidden><summary>填写提示</summary><p>请填写研究问题、采用的方法及已公开的相关成果。编辑 <code>_content/knowledge.md</code></p></details>
+    </div>
+    <figure class="zr-plate">
+      <a class="zr-diagram" href="assets/research/knowledge.svg" aria-label="放大图 2，同一版本变化，两种目录检查" data-caption="同一版本变化，两种目录检查">
+        <img src="assets/research/knowledge.svg" width="540" height="414" alt="Python 3.13 中，匹配项 p 可能是普通文件。检查根目录 root 仍有风险，检查当前的 p 可以排除这次升级带来的非目录遍历风险。">
+      </a>
+      <figcaption><span><b>图 2</b>同一版本变化，两种目录检查</span><a href="assets/research/knowledge.svg" class="zr-enlarge" aria-label="放大图 2"><svg class="zx-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m11-5v5h-5"/></svg>放大</a></figcaption>
+    </figure>
   </div>
+  <div class="zr-links"><span>VersionLens-KG</span><a href="https://zhenguoxu.github.io/versionlens-kg/#cases/wrong_guard">案例演示<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></a><a href="https://zhenguoxu.github.io/versionlens-kg/#evidence">版本证据<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></a><a href="https://zhenguoxu.github.io/versionlens-kg/#benchmarks">评测结果<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></a><a href="https://github.com/ZhenguoXU/versionlens-kg">GitHub<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></a></div>
 </section>
 ```
 
-
-
 ```{=html}
-<section class="zx-field" id="quant">
-  <div class="zx-field-title"><svg class="zx-icon" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 6v32h34M6 29l9-10 8 6 14-17M30 8h7v7"/><path stroke-dasharray="2 4" d="M15 24v12m8-6v6m9-16v16"/><circle class="zx-point" cx="15" cy="19" r="2.7"/></svg><div><h2>金融量化研究</h2><span lang="en">Quantitative Research</span></div></div>
-  <div class="zx-field-body">
-    <div class="zx-prose">
+<section class="zr-field" id="quant" aria-labelledby="zr-quant-title">
+  <div class="zr-head">
+    <span class="zr-num" aria-hidden="true">03</span>
+    <div class="zr-titles"><h2 id="zr-quant-title">金融量化研究</h2><span lang="en">Quantitative Research</span></div>
+    <span class="zr-phase">研究计划</span>
+  </div>
+  <div class="zr-pair">
+    <div class="zr-copy">
 ```
 
 {{< include _content/quant.md >}}
 
 ```{=html}
-</div>
-    <p class="zx-empty-copy">暂未添加研究介绍。</p>
-    <details class="zx-guide" hidden><summary>填写提示</summary><p>请填写研究问题、采用的方法及已公开的相关成果。编辑 <code>_content/quant.md</code></p></details>
+    </div>
+    <figure class="zr-plate">
+      <a class="zr-diagram" href="assets/research/quant.svg" aria-label="放大图 3，关系信号减弱时的权重调整假设" data-caption="关系信号减弱时的权重调整假设">
+        <img src="assets/research/quant.svg" width="540" height="414" alt="金色节点 A 是待预测的股票。虚线表示关联股票的信号减弱，权重 w 调节这部分信息对排序的影响。图中未使用行情或回测数据。">
+      </a>
+      <figcaption><span><b>图 3</b>关系信号减弱时的权重调整假设</span><a href="assets/research/quant.svg" class="zr-enlarge" aria-label="放大图 3"><svg class="zx-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m11-5v5h-5"/></svg>放大</a></figcaption>
+    </figure>
   </div>
+  <div class="zr-links"><span>前期方法</span><a href="https://github.com/ZhenguoXU/st-dacp-net">交通网络中的方向扩散与自适应门控<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4H4v12h12v-3M10 10l6-6M11 4h5v5"/></svg></a></div>
 </section>
 ```
 
-
-
 ```{=html}
-<div class="zx-next"><a class="zx-textlink" href="projects.html">浏览项目 <svg class="zx-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div></div>
+<div class="zx-next"><a class="zx-textlink" href="projects.html">浏览项目 <svg class="zx-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>
+<dialog class="zr-dialog" aria-labelledby="zr-dialog-title">
+  <div class="zr-dialog-head"><h2 id="zr-dialog-title">研究示意图</h2>
+    <button class="zr-close" type="button" aria-label="关闭大图" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  </div>
+  <div class="zr-zoom-panel"><img alt=""></div>
+  <p class="zr-explain" aria-live="polite"></p>
+  <div class="zr-controls"><button class="zr-prev" type="button">上一张</button><span class="zr-index"></span><button class="zr-next" type="button">下一张</button></div>
+</dialog>
+</div>
 ```

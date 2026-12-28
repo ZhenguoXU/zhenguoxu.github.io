@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="414" viewBox="0 0 540 414" role="img" aria-labelledby="plot-title plot-desc">
+<title id="plot-title">股票间的关系信号与可靠性权重</title>
+<desc id="plot-desc">上方的两个假设时点中，邻股对目标股票 A 的关系信号由强变弱。下方将个股基线和经过可靠性加权的关系信息结合，用于比较股票排序。图中没有行情或回测数据。</desc>
+<defs>
+ <linearGradient id="board" x2=".96" y2="1">
+ <stop stop-color="#141a29"/><stop offset=".54" stop-color="#1c2a40"/><stop offset="1" stop-color="#121c2e"/>
+ </linearGradient>
+ <linearGradient id="plane" x1="0" x2="1" y2=".2"><stop stop-color="#2b4560"/><stop offset="1" stop-color="#21314a"/></linearGradient>
+ <pattern id="dots" patternUnits="userSpaceOnUse" width="18" height="18" x="8" y="8"><circle cx="1" cy="1" r=".8" fill="#94adc9" opacity=".18"/></pattern>
+ <marker id="gTip" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" refX="8.4" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1 9 5 1 9" fill="none" stroke="#eac175" stroke-width="1.8" stroke-linejoin="round"/></marker>
+ <marker id="bTip" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" refX="8.4" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1 9 5 1 9" fill="none" stroke="#a8c0d2" stroke-width="1.8" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="540" height="414" rx="10" fill="url(#board)"/>
+<rect x="1" y="1" width="538" height="412" rx="9" fill="url(#dots)" stroke="#91a9ca" stroke-opacity=".22"/>
+<g text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="135" y="37" font-size="20" font-weight="500" fill="#f7f3e8" >关系信号较强</text><text x="405" y="37" font-size="20" font-weight="500" fill="#f7f3e8" >关系信号减弱</text><path d="M136 135m-82 0a82 82 0 1 0 164 0 82 82 0 1 0-164 0" stroke="#546889" stroke-width="1" fill="none" stroke-dasharray="2 6"/><path d="M52 134L98 72" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M52 134L71 182" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M98 72L154 66" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M71 182L124 199" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M124 199L172 187" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M196 83L216 161" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M216 161L172 187" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M154 66L196 83" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M52 134L136 135" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M124 199L136 135" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M136 135L172 187" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M154 66L136 135" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<circle cx="52" cy="134" r="4.55" fill="#a8c0d2" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="98" cy="72" r="4.55" fill="#f7f3e8" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="136" cy="135" r="4.55" fill="#f7f3e8" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="196" cy="83" r="4.55" fill="#a8c0d2" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="216" cy="161" r="4.55" fill="#f7f3e8" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="124" cy="199" r="4.55" fill="#f7f3e8" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="71" cy="182" r="4.55" fill="#a8c0d2" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="172" cy="187" r="4.55" fill="#f7f3e8" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="154" cy="66" r="4.55" fill="#f7f3e8" stroke="#1c2c43" stroke-width="1.1"/><path d="M104 82L124 115" stroke="#eac175" stroke-width="3.3" fill="none" marker-end="url(#gTip)" /><path d="M188 90L152 120" stroke="#eac175" stroke-width="3.2" fill="none" marker-end="url(#gTip)" /><path d="M206 158L157 142" stroke="#eac175" stroke-width="2.6" fill="none" marker-end="url(#gTip)" /><circle cx="98" cy="72" r="7" fill="#eac175" stroke="#1c2c43" stroke-width="1.1"/><circle cx="196" cy="83" r="7" fill="#eac175" stroke="#1c2c43" stroke-width="1.1"/><circle cx="216" cy="161" r="7" fill="#eac175" stroke="#1c2c43" stroke-width="1.1"/><circle cx="136" cy="135" r="23" fill="#eac1751c" stroke="#eac17565" stroke-width="1.3"/><circle cx="136" cy="135" r="16" fill="#eac175" stroke="#f0d29c" stroke-width="1.6"/><text x="136" y="141" font-size="18" font-weight="750" fill="#172338" >A</text><path d="M406 135m-82 0a82 82 0 1 0 164 0 82 82 0 1 0-164 0" stroke="#546889" stroke-width="1" fill="none" stroke-dasharray="2 6"/><path d="M322 134L368 72" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M322 134L341 182" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M368 72L424 66" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M341 182L394 199" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M394 199L442 187" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M466 83L486 161" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M486 161L442 187" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M424 66L466 83" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M322 134L406 135" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M394 199L406 135" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M406 135L442 187" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<path d="M424 66L406 135" stroke="#7899b7" stroke-width="1.65" fill="none" />
+<circle cx="322" cy="134" r="4.55" fill="#a8c0d2" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="368" cy="72" r="4.55" fill="#f7f3e8" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="406" cy="135" r="4.55" fill="#f7f3e8" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="466" cy="83" r="4.55" fill="#a8c0d2" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="486" cy="161" r="4.55" fill="#f7f3e8" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="394" cy="199" r="4.55" fill="#f7f3e8" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="341" cy="182" r="4.55" fill="#a8c0d2" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="442" cy="187" r="4.55" fill="#f7f3e8" stroke="#1c2c43" stroke-width="1.1"/>
+<circle cx="424" cy="66" r="4.55" fill="#f7f3e8" stroke="#1c2c43" stroke-width="1.1"/><path d="M374 82L394 115" stroke="#a8c0d2" stroke-width="1.6" fill="none" marker-end="url(#bTip)" stroke-dasharray="3 6"/><path d="M458 90L422 120" stroke="#a8c0d2" stroke-width="1.6" fill="none" marker-end="url(#bTip)" stroke-dasharray="3 6"/><path d="M476 158L427 142" stroke="#a8c0d2" stroke-width="1.6" fill="none" marker-end="url(#bTip)" stroke-dasharray="3 6"/><circle cx="368" cy="72" r="7" fill="#a8c0d2" stroke="#1c2c43" stroke-width="1.1"/><circle cx="466" cy="83" r="7" fill="#a8c0d2" stroke="#1c2c43" stroke-width="1.1"/><circle cx="486" cy="161" r="7" fill="#a8c0d2" stroke="#1c2c43" stroke-width="1.1"/><circle cx="406" cy="135" r="23" fill="#eac1751c" stroke="#eac17565" stroke-width="1.3"/><circle cx="406" cy="135" r="16" fill="#eac175" stroke="#f0d29c" stroke-width="1.6"/><text x="406" y="141" font-size="18" font-weight="750" fill="#172338" >A</text><path d="M242 135H297" stroke="#eac175" stroke-width="1.8" fill="none" marker-end="url(#gTip)" /><text x="270" y="121" font-size="21" font-weight="400" fill="#eac175" font-family="Georgia, Times New Roman, serif" font-style="italic">t</text><path d="M25 231H515" stroke="#4a5b75" stroke-width="1.1" fill="none" /><rect x="26" y="255" width="136" height="46" rx="6" fill="#25344b" stroke="#75869e" stroke-width="1.3"/><text x="94" y="285" font-size="20" font-weight="500" fill="#f7f3e8" >个股基线</text><rect x="26" y="339" width="136" height="46" rx="6" fill="#25344b" stroke="#75869e" stroke-width="1.3"/><text x="94" y="369" font-size="20" font-weight="500" fill="#f7f3e8" >邻股信息</text><path d="M162 278H330Q345 278 345 293V299" stroke="#a8c0d2" stroke-width="2.2" fill="none" marker-end="url(#bTip)" /><path d="M162 362H205" stroke="#eac175" stroke-width="2" fill="none" marker-end="url(#gTip)" /><circle cx="232" cy="362" r="27" fill="#eac1751c" stroke="#eac17565" stroke-width="1.3"/><circle cx="232" cy="362" r="21" fill="#172338" stroke="#eac175" stroke-width="1.7"/><text x="232" y="370" font-size="29" font-weight="400" fill="#eac175" font-family="Georgia, Times New Roman, serif" font-style="italic">w</text><text x="232" y="324" font-size="17" font-weight="500" fill="#eac175" >可靠性权重</text><path d="M254 362H330Q345 362 345 347V341" stroke="#eac175" stroke-width="2.1" fill="none" marker-end="url(#gTip)" /><circle cx="345" cy="320" r="17" fill="#25344b" stroke="#f7f3e8" stroke-width="1.6"/><path d="M337 320h16M345 312v16" stroke="#f7f3e8" stroke-width="2" fill="none" /><path d="M362 320H409" stroke="#a8c0d2" stroke-width="1.8" fill="none" marker-end="url(#bTip)" /><text x="464" y="354" font-size="20" font-weight="500" fill="#f7f3e8" >股票排序</text><path d="M438 315h52M438 303h32M438 291h17" stroke="#eac175" stroke-width="6" fill="none" />
+</g>
+</svg>
